@@ -24,7 +24,7 @@ rules, and it does not stop macros or other modules from writing EP through the 
 ## Compatibility
 
 - Foundry VTT v13 minimum, verified on v14
-- D&D 5e 5.0 – 5.x, verified on 5.3.3
+- D&D 5e 5.0 – 6.x, verified on 6.0.6
 - No dependencies
 
 ## Install
