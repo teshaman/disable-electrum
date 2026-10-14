@@ -3,7 +3,8 @@
 All notable changes to this module. Newest version first.
 Older packaged zips are kept in `backups/` and are never deleted.
 
-## Unreleased — 2026-10-03
+## 1.0.1 — 2026-10-14
+- dnd5e 6.x support: the manifest now allows dnd5e up to 6.999 (verified on 6.0.6, Foundry 14.367). Foundry refused to enable 1.0.0 on dnd5e 6 because its manifest stopped at 5.999. The sheet, item price and Award dialog selectors were checked on 6.0.6 and still match, so the code is unchanged.
 - Open source under the MIT License (LICENSE file, `license` in module.json).
 - Info page on GitHub Pages: https://teshaman.github.io/disable-electrum/ (`docs/` folder, kept out of module.zip); `url`, `readme`, `changelog` and `bugs` added to module.json.
 - README rewritten with the manifest install URL, what the module does and does not do, and an ownership disclaimer.
