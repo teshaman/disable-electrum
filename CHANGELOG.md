@@ -3,6 +3,9 @@
 All notable changes to this module. Newest version first.
 Older packaged zips are kept in `backups/` and are never deleted.
 
+## 1.0.2 — 2026-12-09
+- Verified on Foundry 14.370 and dnd5e 6.1.2 (no code changes)
+
 ## 1.0.1 — 2026-10-14
 - dnd5e 6.x support: the manifest now allows dnd5e up to 6.999 (verified on 6.0.6, Foundry 14.367). Foundry refused to enable 1.0.0 on dnd5e 6 because its manifest stopped at 5.999. The sheet, item price and Award dialog selectors were checked on 6.0.6 and still match, so the code is unchanged.
 - Open source under the MIT License (LICENSE file, `license` in module.json).
