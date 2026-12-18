@@ -1,9 +1,13 @@
 .disable-electrum--hidden,
+label:has(input[name="system.currency.ep"]),
+label:has(input[name="amount.ep"]),
 input[name="system.currency.ep"],
 input[name="amount.ep"] {
   display: none !important;
 }
 
-select option[value="ep"] {
+.dnd5e2 select option[value="ep"],
+.dnd5e select option[value="ep"],
+select[name="system.price.denomination"] option[value="ep"] {
   display: none !important;
 }

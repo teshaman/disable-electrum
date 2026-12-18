@@ -3,6 +3,11 @@
 All notable changes to this module. Newest version first.
 Older packaged zips are kept in `backups/` and are never deleted.
 
+## 1.0.3 — 2026-12-18
+- Currency conversion and other EP gains become silver instead of hidden electrum
+- Removed the page-wide observer
+- Electrum options are only hidden in dnd5e windows
+
 ## 1.0.2 — 2026-12-09
 - Verified on Foundry 14.370 and dnd5e 6.1.2 (no code changes)
 
